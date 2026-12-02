@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>李宜晋 · 佑心宁容</title>
+<meta name="description" content="李宜晋，杭州创业者。做工业 B2B 营销网站、SEO/GEO 与 AI 落地，让客户搜得到、让询盘接得住。">
+<meta property="og:title" content="李宜晋 · 佑心宁容">
+<meta property="og:description" content="做工业 B2B 营销网站、SEO/GEO 与 AI 落地。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0b0e14;
+  --panel:#11161f;
+  --panel2:#151b26;
+  --line:#242c3a;
+  --text:#e8ebf0;
+  --muted:#98a2b3;
+  --dim:#6f7a8c;
+  --gold:#d8b24a;
+  --gold-soft:#f0d58c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(900px 500px at 80% -10%, rgba(216,178,74,.10), transparent 60%),
+    radial-gradient(700px 400px at 0% 20%, rgba(70,110,180,.08), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed; inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size:64px 64px;
+  pointer-events:none;
+  z-index:0;
+}
+.wrap{width:min(1120px,calc(100% - 48px));margin:0 auto;position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--gold-soft)}
+header{
+  position:sticky;top:0;z-index:20;
+  backdrop-filter:blur(14px);
+  background:rgba(11,14,20,.72);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:40px;height:40px;border-radius:50%;border:1px solid var(--line)}
+.brand strong{font-size:15px;letter-spacing:.04em}
+.brand span{display:block;font-size:11px;color:var(--dim);letter-spacing:.12em}
+.nav-links{display:flex;gap:24px;font-size:13px;color:var(--muted)}
+@media(max-width:720px){.nav-links{display:none}}
+main{padding:72px 0 40px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;min-height:520px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:32px;min-height:auto}}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.kicker::before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{font-size:clamp(42px,6.4vw,76px);line-height:1.12;margin:18px 0 20px;letter-spacing:-.02em;font-weight:800}
+h1 em{font-style:normal;color:var(--gold-soft)}
+.lead{font-size:17px;color:var(--muted);max-width:600px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--text);background:rgba(255,255,255,.02);transition:.2s}
+.btn:hover{border-color:rgba(216,178,74,.5);background:rgba(216,178,74,.08);color:var(--gold-soft)}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#171208;font-weight:700}
+.btn.primary:hover{background:var(--gold-soft);color:#171208}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tag{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:rgba(255,255,255,.02)}
+.panel{
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));
+  border:1px solid var(--line);border-radius:18px;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+  overflow:hidden;
+}
+.panel-head{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);font-size:12px;color:var(--dim);letter-spacing:.1em}
+.dots{display:flex;gap:6px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#333c4d;display:block}
+.panel-body{padding:22px}
+.panel-title{font-size:13px;color:var(--gold);letter-spacing:.12em;margin-bottom:16px}
+.flow{display:grid;gap:10px}
+.step{display:flex;gap:14px;align-items:flex-start;padding:12px 14px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.05);border-radius:12px}
+.step b{color:var(--gold-soft);font-size:12px;min-width:22px;padding-top:2px}
+.step p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.step p strong{display:block;color:var(--text);font-size:14px;margin-bottom:2px;font-weight:600}
+section{padding:84px 0;border-top:1px solid rgba(255,255,255,.06)}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:36px}
+.sec-num{font-size:12px;color:var(--gold);letter-spacing:.16em}
+.sec-head h2{font-size:clamp(26px,3.6vw,38px);margin:0;letter-spacing:-.01em}
+.sec-head p{margin:0 0 0 auto;color:var(--dim);font-size:13px}
+@media(max-width:720px){.sec-head p{display:none}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:rgba(216,178,74,.32)}
+.card .no{font-size:11px;color:var(--gold);letter-spacing:.14em;margin-bottom:18px;display:block}
+.card h3{font-size:18px;margin:0 0 10px}
+.card p{margin:0;font-size:13.5px;color:var(--muted)}
+.work{display:grid;grid-template-columns:1.25fr .75fr;gap:34px;align-items:center}
+@media(max-width:900px){.work{grid-template-columns:1fr}}
+.shot{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);transition:.25s}
+.shot:hover{border-color:rgba(216,178,74,.4);transform:translateY(-2px)}
+.shot img{display:block;width:100%;height:auto}
+.work-copy h3{font-size:24px;margin:0 0 8px}
+.work-copy .sub{font-size:12px;color:var(--gold);letter-spacing:.12em;margin-bottom:18px}
+.work-copy p{color:var(--muted);font-size:14px;margin:0 0 18px}
+.work-copy ul{margin:0;padding-left:18px;color:var(--muted);font-size:13.5px}
+.work-copy li{margin-bottom:8px}
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+@media(max-width:720px){.principles{grid-template-columns:1fr}}
+.pr{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.07);display:flex;gap:18px}
+.pr b{color:var(--gold);font-size:12px;letter-spacing:.1em;min-width:26px;padding-top:3px}
+.pr h3{margin:0 0 6px;font-size:17px}
+.pr p{margin:0;color:var(--muted);font-size:13.5px}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:24px}}
+.about h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 18px}
+.about p{color:var(--muted);margin:0 0 14px}
+.about strong{color:var(--text)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+footer{padding:38px 0 46px;border-top:1px solid rgba(255,255,255,.06);color:var(--dim);font-size:12px}
+.foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="./avatar.png" alt="李宜晋">
+      <div><strong>李宜晋</strong><span>YOUXIN NINGRONG</span></div>
+    </a>
+    <nav class="nav-links">
+      <a href="#doing">现在在做</a>
+      <a href="#work">作品</a>
+      <a href="#way">怎么做事</a>
+      <a href="#about">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="hero" style="border-top:0;padding-top:0">
+    <div class="reveal">
+      <div class="kicker">杭州 · 佑心宁容</div>
+      <h1>让客户搜得到，<br>让询盘<em>接得住</em>。</h1>
+      <p class="lead">做工业 B2B 营销网站、SEO/GEO 和 AI 落地。不把 AI 讲成概念，只看它能不能省人工、接询盘、把一件事从头跑到尾。</p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.youxindev.cn" target="_blank" rel="noopener">看官网 →</a>
+        <a class="btn" href="https://github.com/385206159-cmyk" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:385206159@qq.com">写邮件</a>
+      </div>
+      <div class="tags">
+        <span class="tag">工业 B2B</span>
+        <span class="tag">SEO / GEO</span>
+        <span class="tag">AI 客服</span>
+        <span class="tag">多 Agent</span>
+        <span class="tag">内容自动化</span>
+      </div>
+    </div>
+    <div class="panel reveal">
+      <div class="panel-head"><span>一条询盘怎么来</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="panel-body">
+        <div class="panel-title">从搜索到联系</div>
+        <div class="flow">
+          <div class="step"><b>01</b><p><strong>客户先搜</strong>产品、厂家、价格、对比、维修，一个真实问题都不放过。</p></div>
+          <div class="step"><b>02</b><p><strong>页面先答</strong>一个词一页，把参数、场景、认证、报价边界写清楚。</p></div>
+          <div class="step"><b>03</b><p><strong>询盘落地</strong>表单、电话、微信都进客户自己的后台，不过中间商。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="doing">
+    <div class="sec-head reveal"><span class="sec-num">01</span><h2>现在在做</h2><p>三件事，都围绕“能交付”</p></div>
+    <div class="cards">
+      <div class="card reveal"><span class="no">WEBSITE</span><h3>工业营销网站</h3><p>按行业做样板站，按客户真实会搜的词做落地页。页面、内链、结构化数据、收录和询盘后台一起交，站和线索都归客户。</p></div>
+      <div class="card reveal"><span class="no">AI SERVICE</span><h3>AI 客服与小程序</h3><p>给中小企业做能接询盘、能回答常见问题的工具。不追求像人聊天，先把客户常问的那几十个问题答准。</p></div>
+      <div class="card reveal"><span class="no">DELIVERY</span><h3>AI 交付军团</h3><p>用多个 Agent 把建站、内容、视频、客服拆开，做成能重复跑的流程。目标不是演示一次，是下一次还能用。</p></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="sec-head reveal"><span class="sec-num">02</span><h2>选几个能看的</h2><p>先看东西，再谈合作</p></div>
+    <div class="work">
+      <a class="shot reveal" href="https://www.youxindev.cn" target="_blank" rel="noopener">
+        <img src="./youxindev-home.png" alt="佑心宁容官网首页截图">
+      </a>
+      <div class="work-copy reveal">
+        <div class="sub">佑心宁容 · 工业 B2B 营销网站</div>
+        <h3>不是做一个只能看的官网</h3>
+        <p>而是按客户真实会搜的词，一个词一页地铺内容。客户搜产品、搜厂家、搜价格、搜对比、搜维修，每一搜都该有一页通向你。</p>
+        <ul>
+          <li>行业样板站，先看交付标准</li>
+          <li>SEO 与 GEO 一起做，百度和 AI 搜索都能读</li>
+          <li>域名、后台、线索数据都在客户手里</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="way">
+    <div class="sec-head reveal"><span class="sec-num">03</span><h2>怎么做事</h2><p>四条，写在前面</p></div>
+    <div class="principles">
+      <div class="pr reveal"><b>01</b><div><h3>先看结果，再看技术</h3><p>能带来客户、能减少返工，才算有用。技术是工具，不是展品。</p></div></div>
+      <div class="pr reveal"><b>02</b><div><h3>能本地跑就本地跑</h3><p>成本要算清楚，数据尽量留在自己手里。不为了“云”而云。</p></div></div>
+      <div class="pr reveal"><b>03</b><div><h3>一次做对，后面能重复</h3><p>把动作写成流程。下次遇到同类活，不从零开始。</p></div></div>
+      <div class="pr reveal"><b>04</b><div><h3>写东西说人话</h3><p>不堆术语，不写空话。客户看得懂，才算写清楚。</p></div></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div class="reveal">
+        <div class="kicker">关于我</div>
+        <h2>在杭州，做长期能用的东西</h2>
+        <p><strong>李宜晋</strong>，佑心宁容主理人。长期做工业网站和网络营销，服务工业制造、环保设备、机械设备等行业。</p>
+        <p>现在在研究多 Agent 协作、内容自动化、本地模型和开源工具。平时修禅，关注净土与禅宗，也写一些修行笔记。</p>
+        <div class="contact">
+          <a class="btn" href="https://www.youxindev.cn" target="_blank" rel="noopener">youxindev.cn</a>
+          <a class="btn" href="mailto:385206159@qq.com">385206159@qq.com</a>
+        </div>
+      </div>
+      <div class="panel reveal">
+        <div class="panel-head"><span>合作之前</span><span class="dots"><i></i><i></i><i></i></span></div>
+        <div class="panel-body">
+          <div class="flow">
+            <div class="step"><b>01</b><p><strong>先说行业</strong>做什么产品，客户是谁，主要市场在哪。</p></div>
+            <div class="step"><b>02</b><p><strong>再看现成站</strong>对应的行业样板直接发你，先看交付标准。</p></div>
+            <div class="step"><b>03</b><p><strong>最后谈范围</strong>确认页面规模、交付内容和报价，不打包卖看不懂的东西。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 李宜晋 · 佑心宁容</span>
+    <span>杭州 · <a href="https://www.youxindev.cn" target="_blank" rel="noopener">youxindev.cn</a></span>
+  </div>
+</footer>
+
+<script>
+const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.12}) : null;
+document.querySelectorAll('.reveal').forEach(el=>{ io ? io.observe(el) : el.classList.add('in'); });
+</script>
+</body>
+</html>
